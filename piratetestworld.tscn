@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://dy8up085i8xnt"]
+
+[ext_resource type="PackedScene" uid="uid://5vrlu67k0cbw" path="res://OBJ format/GLB format/boat-row-large.glb" id="1_y65nn"]
+[ext_resource type="PackedScene" uid="uid://do1riqje4cvi2" path="res://OBJ format/GLB format/tower-complete-large.glb" id="2_85axi"]
+[ext_resource type="PackedScene" uid="uid://cepwkvqg41igs" path="res://OBJ format/GLB format/ship-large.glb" id="3_u32qc"]
+[ext_resource type="PackedScene" uid="uid://d37xtic6yhhu7" path="res://OBJ format/GLB format/rocks-sand-b.glb" id="4_bi01j"]
+[ext_resource type="PackedScene" uid="uid://jbu47gk5dqln" path="res://OBJ format/GLB format/palm-detailed-straight.glb" id="5_n4a1t"]
+[ext_resource type="PackedScene" uid="uid://oef2a00ea476" path="res://OBJ format/GLB format/structure-platform-small.glb" id="6_egdax"]
+[ext_resource type="PackedScene" uid="uid://cenw3ymxtvda8" path="res://OBJ format/GLB format/ship-ghost.glb" id="7_p3ta1"]
+[ext_resource type="PackedScene" uid="uid://s7473ivaow3h" path="res://OBJ format/GLB format/rocks-sand-c.glb" id="8_1to02"]
+[ext_resource type="PackedScene" uid="uid://ccqrpgrb5j6ce" path="res://OBJ format/GLB format/patch-sand-foliage.glb" id="9_fjtgc"]
+[ext_resource type="PackedScene" uid="uid://bj4246l2ur7w1" path="res://OBJ format/GLB format/cannon-mobile.glb" id="10_5gy76"]
+
+[node name="Node3D" type="Node3D" unique_id=788288313]
+
+[node name="boat-row-large2" parent="." unique_id=1352989246 instance=ExtResource("1_y65nn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.52946234, -1.2422771, -16.153475)
+
+[node name="tower-complete-large2" parent="." unique_id=282944464 instance=ExtResource("2_85axi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7545862, 1.2449722, 0.24326372)
+
+[node name="ship-large2" parent="." unique_id=862077779 instance=ExtResource("3_u32qc")]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 1.9736083, 7.450581e-09, -23.421253)
+
+[node name="rocks-sand-b2" parent="." unique_id=767613197 instance=ExtResource("4_bi01j")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.177725, 0, 3.8630342)
+
+[node name="palm-detailed-straight2" parent="." unique_id=1947952581 instance=ExtResource("5_n4a1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.6172504, 0, 2.9576907)
+
+[node name="palm-detailed-straight3" parent="." unique_id=1896520061 instance=ExtResource("5_n4a1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.9866695, 0, -1.6868448)
+
+[node name="palm-detailed-straight4" parent="." unique_id=699534172 instance=ExtResource("5_n4a1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.0540724, 0, -0.015320063)
+
+[node name="palm-detailed-straight4" parent="palm-detailed-straight4" unique_id=1696007031 instance=ExtResource("5_n4a1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7593145, 0, -6.726513)
+
+[node name="structure-platform-small2" parent="palm-detailed-straight4" unique_id=528695359 instance=ExtResource("6_egdax")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.485867, 1.3673086, -4.5653973)
+
+[node name="palm-detailed-straight5" parent="." unique_id=2020341079 instance=ExtResource("5_n4a1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.206625, 0, -3.0089686)
+
+[node name="ship-ghost2" parent="." unique_id=785770359 instance=ExtResource("7_p3ta1")]
+transform = Transform3D(-0.6972753, 0, -0.06170271, 0, 0.7, 0, 0.06170271, 0, -0.6972753, 0.14357471, 0.15859509, 22.566074)
+
+[node name="rocks-sand-c2" parent="." unique_id=947472086 instance=ExtResource("8_1to02")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.071924, 0, -0.005578041)
+
+[node name="patch-sand-foliage2" parent="." unique_id=1914883054 instance=ExtResource("9_fjtgc")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0.029543877, 0.11176133, -0.25419652)
+
+[node name="cannon-mobile2" parent="." unique_id=1035357629 instance=ExtResource("10_5gy76")]
+transform = Transform3D(0.8734495, 0, 0.48691478, 0, 1, 0, -0.48691478, 0, 0.8734495, -6.9221163, 1.2670274, -6.2008657)
+
+[node name="ship-ghost3" parent="." unique_id=765539246 instance=ExtResource("7_p3ta1")]
+transform = Transform3D(-0.49558812, 0, -0.066275194, 0, 0.5, 0, 0.066275194, 0, -0.49558812, 5.7406406, 0, 29.200212)
+
+[node name="ship-ghost3" parent="ship-ghost3" unique_id=589606176 instance=ExtResource("7_p3ta1")]
+transform = Transform3D(0.4986361, 0, -0.03690636, 0, 0.5, 0, 0.03690636, 0, 0.4986361, 9.817566, 0, -1.2859306)
+
+[node name="ship-ghost4" parent="." unique_id=613372897 instance=ExtResource("7_p3ta1")]
+transform = Transform3D(-0.49968588, 0, 0.017720163, 0, 0.5, 0, -0.017720163, 0, -0.49968588, -3.8229284, 0, 29.249634)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1667785121]
+transform = Transform3D(0.29250082, -0.25401118, 0.92191195, 0.07681801, 0.9672013, 0.24211708, -0.9531748, 0, 0.3024198, 29.344852, 15.713656, 14.4797945)
+
+[node name="boat-row-large3" parent="." unique_id=1299890551 instance=ExtResource("1_y65nn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.304431, -1.2422771, -22.496014)
+
+[node name="boat-row-large4" parent="." unique_id=1684400959 instance=ExtResource("1_y65nn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.211174, -1.2422771, -18.065048)
+
+[node name="boat-row-large2" parent="boat-row-large4" unique_id=472139670 instance=ExtResource("1_y65nn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7749686, 0, -6.342538)
